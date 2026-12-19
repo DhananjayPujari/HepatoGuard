@@ -1,0 +1,43 @@
+# Local Python environments and generated caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+build/
+dist/
+*.egg-info/
+
+# Local configuration, credentials and IDE files
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Local research data, notebooks and private assessment exports
+*.csv
+*.xlsx
+*.xls
+*.xpt
+*.parquet
+*.ipynb
+*.pdf
+*.zip
+HepatoGuard_Assessment_Report*
+reports/
+data/
+datasets/
+
+# Only the finalized, trusted deployment artifact is intended for the repository
+*.pkl
+!HepatoGuard_Model.pkl
+*.joblib
