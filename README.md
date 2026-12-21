@@ -43,6 +43,8 @@ Rather than optimizing accuracy alone, the project compares discrimination, reca
 
 ## Dataset and Screening Target
 
+[![Explore Dataset Documentation](https://img.shields.io/badge/Explore_Dataset_Documentation-0B2340?style=for-the-badge&logo=files&logoColor=white)](docs/dataset.md)
+
 **Source:** National Health and Nutrition Examination Survey (NHANES), August 2021–August 2023, published by CDC/NCHS.
 
 [Official NHANES examination data and documentation](https://wwwn.cdc.gov/nchs/nhanes/search/DataPage.aspx?Component=Examination&Cycle=2021-2023)
@@ -219,33 +221,60 @@ Development environment: Python 3.13.0, Scikit-learn 1.5.2. See `requirements.tx
 
 ---
 
+
 ## Repository Structure
 
 ```text
 HepatoGuard/
+├── .devcontainer/
 ├── .streamlit/
 │   └── config.toml
+│
 ├── assets/
 │   ├── home_hero.png
 │   ├── performance_curves.json
 │   └── training_ranges.json
+│
 ├── docs/
-│   └── readme/
-│       ├── class-distribution.png
-│       ├── learning-curves.png
-│       └── test-confusion-matrix.png
+│   ├── dataset.md
+│   ├── readme/
+│   │   ├── hepatoguard-banner.svg
+│   │   ├── class-distribution.png
+│   │   ├── learning-curves.png
+│   │   └── test-confusion-matrix.png
+│   └── screenshots/
+│       ├── home.png
+│       ├── risk-assessment.png
+│       ├── results.png
+│       ├── model-performance.png
+│       └── about.png
+│
+├── notebooks/
+│   └── HepatoGuard_Portfolio.ipynb
+│
 ├── pages/
 │   ├── home.py
 │   ├── risk_assessment.py
 │   ├── results.py
 │   ├── model_performance.py
 │   └── about.py
+│
 ├── app.py
 ├── HepatoGuard_Model.pkl
 ├── requirements.txt
 ├── .gitignore
 └── README.md
 ```
+
+**Repository organization**
+
+- `assets/` — Application visuals and aggregate model reference data.
+- `docs/` — Dataset documentation, evaluation charts and application screenshots.
+- `notebooks/` — Machine learning development and evaluation notebook.
+- `pages/` — Individual Streamlit application modules.
+- `app.py` — Main application entry point.
+- `HepatoGuard_Model.pkl` — Trained model, preprocessing pipeline and deployment configuration.
+
 
 The serialized deployment artifact contains the fitted preprocessing and Logistic Regression pipeline, feature order and selected threshold. Keep the artifact with its matching range and curve files. Only load pickle or Joblib artifacts from trusted sources.
 
