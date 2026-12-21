@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="326" viewBox="0 0 1200 326" role="img" aria-labelledby="title description">
+  <title id="title">HepatoGuard</title>
+  <desc id="description">Machine Learning–Based Liver Fibrosis Screening Classification. Healthcare Analytics · Applied Machine Learning · End-to-End Deployment.</desc>
+  <rect width="1200" height="326" rx="20" fill="#0B2340"/>
+  <g transform="translate(600 63)" fill="none" stroke="#60A5FA" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0-21C-6-15-12-13-17-12V1C-17 13-9 19 0 22C9 19 17 13 17 1V-12C12-13 6-15 0-21Z"/>
+    <path d="M0-6V7M-6.5.5H6.5"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="600" y="148" font-size="38" font-weight="700" fill="#FFFFFF">HepatoGuard</text>
+    <text x="600" y="207" font-size="25" font-weight="600" fill="#93C5FD">Machine Learning–Based Liver Fibrosis Screening Classification</text>
+    <path d="M460 237H740" stroke="#60A5FA" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="600" y="283" font-size="22" font-weight="400" fill="#CBD5E1">Healthcare Analytics · Applied Machine Learning · End-to-End Deployment</text>
+  </g>
+</svg>

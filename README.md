@@ -1,9 +1,7 @@
 <div align="center">
 
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B2340,100:1D4ED8&height=240&section=header&text=HepatoGuard&fontSize=60&fontColor=FFFFFF&fontAlignY=36&desc=Machine%20Learning%20Based%20Liver%20Fibrosis%20Screening%20Classification&descSize=16&descAlignY=58" width="100%" alt="HepatoGuard"/>
-
-**Healthcare Analytics · Applied Machine Learning · End-to-End Deployment**
+<img src="docs/readme/hepatoguard-banner.svg" width="100%" alt="HepatoGuard"/>
 
 
 [![Launch application](https://img.shields.io/badge/Launch_Application-1D4ED8?style=for-the-badge&logo=streamlit&logoColor=white)](https://hepatoguard.streamlit.app/)
