@@ -171,7 +171,7 @@ Explore the project objectives, key performance metrics and application navigati
 
 A six-step assessment featuring 25 input variables, a BMI calculator, input guidance and data-quality warnings.
 
-<img src="docs/screenshots/risk-assessment.png" width="100%" alt="Risk Assessment Page"/>
+<img src="docs/screenshots/risk_assessment.png" width="100%" alt="Risk Assessment Page"/>
 
 </details>
 
@@ -180,7 +180,7 @@ A six-step assessment featuring 25 input variables, a BMI calculator, input guid
 
 Screening classification, model score, decision threshold, input summary and downloadable assessment report.
 
-<img src="docs/screenshots/results.png" width="100%" alt="Results Page"/>
+<img src="docs/screenshots/result.png" width="100%" alt="Results Page"/>
 
 </details>
 
@@ -189,7 +189,7 @@ Screening classification, model score, decision threshold, input summary and dow
 
 Detailed model evaluation, algorithm comparison, threshold optimization, feature importance and generalization analysis.
 
-<img src="docs/screenshots/model-performance.png" width="100%" alt="Model Performance Page"/>
+<img src="docs/screenshots/model_performance.png" width="100%" alt="Model Performance Page"/>
 
 </details>
 
