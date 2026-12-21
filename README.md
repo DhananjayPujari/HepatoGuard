@@ -63,6 +63,10 @@ The application requires no raw participant-level records for inference. The inc
 
 ## Machine Learning Workflow
 
+[![Explore Jupyter Notebook](https://img.shields.io/badge/Explore_Jupyter_Notebook-0B2340?style=for-the-badge&logo=jupyter&logoColor=F37626)](notebooks/HepatoGuard_Portfolio.ipynb)
+
+The complete development notebook documents data preparation, exploratory analysis, feature engineering, model comparison, hyperparameter tuning, threshold optimization and final held-out evaluation.
+
 **Problem Definition → Data Preparation → EDA → Preprocessing → Model Comparison → Tuning → Validation → Deployment**
 
 ### Data preparation & exploratory analysis

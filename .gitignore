@@ -41,3 +41,8 @@ datasets/
 *.pkl
 !HepatoGuard_Model.pkl
 *.joblib
+
+# Notebook development files
+.ipynb_checkpoints/
+notebook_artifacts/
+NHANES_2021_2023.csv
