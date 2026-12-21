@@ -153,17 +153,54 @@ These results illustrate why the model should be treated as an exploratory scree
 
 ---
 
+
 ## Application Showcase
 
-[**Launch the interactive HepatoGuard application**](https://hepatoguard.streamlit.app/)
+[![Launch HepatoGuard](https://img.shields.io/badge/Launch_HepatoGuard-1D4ED8?style=for-the-badge&logo=streamlit&logoColor=white)](https://hepatoguard.streamlit.app/)
 
-- **Home** — Project overview, key metrics and application navigation.
-- **Risk Assessment** — Six-step guided assessment with 25 inputs, BMI calculator, descriptive dropdowns and data-quality warnings.
-- **Results** — Screening classification, model score, decision threshold, input summary and downloadable HTML report.
-- **Model Performance** — Held-out metrics, ROC and precision–recall curves, model comparisons, class weighting, threshold optimization, feature importance and generalization analysis.
-- **About** — Data source, methodology, technology stack and responsible-use limitations.
+### Home — Application Overview
 
-The application loads the fitted preprocessing and classifier pipeline together with the expected feature order and selected threshold. Inference does not require retraining the model.
+Explore the project objectives, key performance metrics and application navigation.
+
+<div align="center">
+  <img src="docs/screenshots/home.png" width="100%" alt="HepatoGuard Home Page"/>
+</div>
+
+<details>
+<summary><strong>Risk Assessment — Guided Screening Interface</strong></summary>
+
+A six-step assessment featuring 25 input variables, a BMI calculator, input guidance and data-quality warnings.
+
+<img src="docs/screenshots/risk-assessment.png" width="100%" alt="Risk Assessment Page"/>
+
+</details>
+
+<details>
+<summary><strong>Results — Screening Classification</strong></summary>
+
+Screening classification, model score, decision threshold, input summary and downloadable assessment report.
+
+<img src="docs/screenshots/results.png" width="100%" alt="Results Page"/>
+
+</details>
+
+<details>
+<summary><strong>Model Performance — Technical Evaluation</strong></summary>
+
+Detailed model evaluation, algorithm comparison, threshold optimization, feature importance and generalization analysis.
+
+<img src="docs/screenshots/model-performance.png" width="100%" alt="Model Performance Page"/>
+
+</details>
+
+<details>
+<summary><strong>About — Project Methodology</strong></summary>
+
+Project background, dataset information, technology stack and responsible-use limitations.
+
+<img src="docs/screenshots/about.png" width="100%" alt="About Page"/>
+
+</details>
 
 ---
 
